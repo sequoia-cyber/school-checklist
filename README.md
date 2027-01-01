@@ -1,2 +1,12 @@
-# school-checklist
-返校行囊装箱清单：书包/行李箱分装，勾选即装箱，GitHub Pages 单页应用
+# 返校行囊装箱清单
+
+勾选物品装入书包 / 行李箱的双容器清单，Apple HIG 风格单页应用。
+
+- 在线使用：https://sequoia-cyber.github.io/school-checklist/
+- 单文件 index.html，零外部依赖，进度存本地 localStorage
+
+## 功能
+- 随身书包 20 格 / 住宿行李箱 20 格，勾选即装箱
+- 学习 / 生活 / 娱乐分类筛选，按容器视图切换
+- 物品一键换到另一只行囊，自定义物品增删（可撤销）
+- 双主题（自动跟随系统深浅色）、键盘可达、44pt 触控目标
